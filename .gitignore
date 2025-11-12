@@ -1,0 +1,42 @@
+# === FICHIERS ET DOSSIERS PYTHON ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dbt_env/
+.venv/
+venv/
+
+# === FICHIERS DBT ===
+target/
+logs/
+dbt_packages/
+dbt_modules/
+
+# === CONFIGS / SENSIBLES ===
+profiles.yml
+*.key
+*.json
+
+# === FICHIERS TEMPORAIRES / OS ===
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# === IDE / ENVIRONNEMENT ===
+.idea/
+.vscode/
+*.iml
+
+# === DOCUMENTS LOCAUX ===
+recap_pipeline_dbt_bigquery.pdf
+
+# === DEPENDANCES ===
+__pycache__/
+*.bak
+*.swp
+
+# === DATA LOCALE (ne pas pousser tes fichiers sources bruts) ===
+data_sources/

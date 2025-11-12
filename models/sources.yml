@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: datalake
+    database: projet-dbt-ferroudja
+    schema: datalake
+    tables:
+      - name: customers_raw
+      - name: orders_raw
+      - name: products_raw
